@@ -1,0 +1,29 @@
+{{>layouts/header}}
+{{#bookEdit}}
+<form class="container" action="/bookstore/update" method="post">
+    <input type = "hidden" value="{{id}}" name="id">
+    <div class="mb-3">
+        <label class="form-label">제목</label>
+        <input type="text" class="form-control" name="title" value="{{title}}">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">내용</label>
+        <textarea class="form-control" name="content" value="{{content}}">{{content}}</textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">출간일</label>
+        <input type="text" class="form-control" name="created" value="{{created}}">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">저자명</label>
+        <input type="text" class="form-control" name="author_id" value="{{author_id}}">
+    </div>
+
+    <button type="submit" class="btn btn-warning">제출</button>
+    <button type="button" class="btn btn-dark"><a href="/bookstore">LIST</a></button>
+</form>
+{{/bookEdit}}
+{{>layouts/footer}}

@@ -1,0 +1,23 @@
+{{>layouts/header}}
+
+<div class="card" style="width: 18rem;">
+    {{#bookDetail}}
+        <img src="https://dimg.donga.com/wps/NEWS/IMAGE/2022/01/28/111500268.2.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title" hidden="true">{{id}}</h5>
+            <h5 class="card-title">{{title}}</h5>
+            <p class="card-text">{{content}}</p>
+            <p class="card-text">{{created}}</p>
+            <p class="card-text">{{author_id}}</p>
+            <a href="/bookstore" class="btn btn-secondary">Go To List</a>
+            <a href="/bookstore/{{id}}/edit" class="btn btn-success">수정</a>
+            <a href="/bookstore/{{id}}/delete" class="btn btn-danger">삭제</a>
+
+        </div>
+    {{/bookDetail}}
+</div>
+
+<!--        <img src="https://www.gklibrarykor.com/wp-content/uploads/2024/08/1_%EA%B0%95%EC%95%84%EC%A7%80%EC%9D%98-%EC%8B%A0%EC%B2%B4%EC%A0%81-%ED%8A%B9%EC%A7%95.jpg" class="card-img-top" alt="...">-->
+<!--        <img src="https://imagescdn.gettyimagesbank.com/500/202503/a14151188.jpg" class="card-img-top" alt="...">-->
+
+{{>layouts/footer}}

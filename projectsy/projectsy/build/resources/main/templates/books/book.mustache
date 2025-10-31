@@ -1,0 +1,30 @@
+{{>layouts/header}}
+
+<table class="table table-striped">
+    <button type="button" class="custom-btn">
+        <a href="/bookstore/insert">도서 등록</a>
+    </button>
+
+    <thead>
+        <tr>
+            <th scope="col">SEQ</th>
+            <th scope="col">Title</th>
+            <th scope="col">Content</th>
+            <th scope="col">Created</th>
+            <th scope="col">author_id</th>
+        </tr>
+    </thead>
+    <tbody>
+    {{#bookList}}
+        <tr>
+            <td>{{id}}</td>
+            <td><a href = "/bookstore/{{id}}">{{title}}</a></td>
+            <td>{{content}}</td>
+            <td>{{created}}</td>
+            <td>{{author_id}}</td>
+        </tr>
+    {{/bookList}}
+    </tbody>
+</table>
+
+{{>layouts/footer}}

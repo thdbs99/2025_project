@@ -1,0 +1,28 @@
+{{>layouts/header}}
+
+<form class="container" action="/bookstore/create" method="post">
+    <div class="mb-3">
+        <label class="form-label">제목</label>
+        <input type="text" class="form-control" name="title">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">내용</label>
+        <textarea class="form-control" name="content"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">출간일</label>
+        <input type="text" class="form-control" name="created">
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">저자명</label>
+        <input type="text" class="form-control" name="author_id">
+    </div>
+
+    <button type="submit" class="btn btn-warning">제출</button>
+    <a href="/bookstore" class="btn btn-dark">LIST</a>
+</form>
+
+{{>layouts/footer}}
